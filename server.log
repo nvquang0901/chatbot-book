@@ -1,0 +1,50 @@
+INFO:     Started server process [78567]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+
+🆕 [DEBUG] Generating NEW Conversation for 'conv_product_docker_kubernetes_anonymous'
+   ➤ Injecting System Prompt (First Time Only)
+INFO:     127.0.0.1:52909 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+
+🔄 [DEBUG] Found EXISTING Conversation: conv_694cf23cc4108194a8a92330a5d92da804342657ee2faa5a
+   ➤ Skipping System Prompt (Stateful Mode)
+INFO:     127.0.0.1:52909 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53001 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54149 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54149 - "GET /openapi.json HTTP/1.1" 200 OK
+
+🆕 [DEBUG] Generating NEW Conversation for 'conv_product_mobile_app_flutter_anonymous'
+   ➤ Injecting System Prompt (First Time Only)
+INFO:     127.0.0.1:54151 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+
+🔄 [DEBUG] Found EXISTING Conversation: conv_694d52f1b7248197a23d8759acc2b55c00b8d6d14a463335
+   ➤ Skipping System Prompt (Stateful Mode)
+INFO:     127.0.0.1:54173 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+
+🔄 [DEBUG] Found EXISTING Conversation: conv_694d52f1b7248197a23d8759acc2b55c00b8d6d14a463335
+   ➤ Skipping System Prompt (Stateful Mode)
+INFO:     127.0.0.1:54183 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+
+🔄 [DEBUG] Found EXISTING Conversation: conv_694d52f1b7248197a23d8759acc2b55c00b8d6d14a463335
+   ➤ Skipping System Prompt (Stateful Mode)
+INFO:     127.0.0.1:56061 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56364 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56366 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56377 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56377 - "GET /openapi.json HTTP/1.1" 200 OK
+
+🆕 [DEBUG] Generating NEW Conversation for 'conv_product_cybersecurity_basics_anonymous'
+   ➤ Injecting System Prompt (First Time Only)
+INFO:     127.0.0.1:56379 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+
+🔄 [DEBUG] Found EXISTING Conversation: conv_694dfb4dddcc8190bac9ef0fcded92330f5ffddc2cd3f36e
+   ➤ Skipping System Prompt (Stateful Mode)
+INFO:     127.0.0.1:56399 - "POST /api/v1/chat/product HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56447 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56447 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [78567]

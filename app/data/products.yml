@@ -1,0 +1,702 @@
+# Product Data Registry
+# Structure: product_id -> {title, desc}
+
+python_basics:
+  title: "Python Cơ Bản - Lập Trình Cho Người Mới Bắt Đầu"
+  desc: |
+    Khóa học Python từ con số 0, phù hợp cho người chưa biết gì về lập trình.
+
+    KHÓA HỌC: PYTHON CƠ BẢN
+    GIẢNG VIÊN: Nguyễn Văn A
+
+    MÔ TẢ:
+    Khóa học này sẽ giúp bạn nắm vững nền tảng Python từ đầu.
+
+    NỘI DUNG CHI TIẾT:
+    - Chương 1: Cài đặt môi trường Python & VS Code
+    - Chương 2: Biến và kiểu dữ liệu (int, float, string, boolean)
+    - Chương 3: Cấu trúc điều khiển (if-else, for, while)
+    - Chương 4: Hàm và Module
+    - Chương 5: Làm việc với File
+    - Chương 6: Xử lý ngoại lệ (Exception Handling)
+
+    DỰ ÁN THỰC HÀNH:
+    - Xây dựng máy tính đơn giản
+    - Quản lý danh bạ điện thoại
+    - Trò chơi đoán số
+
+web_development_fullstack:
+  title: "Phát Triển Web Full-Stack với Python & React"
+  desc: |
+    Học cách xây dựng ứng dụng web hoàn chỉnh từ Backend đến Frontend.
+
+    KHÓA HỌC: WEB DEVELOPMENT FULL-STACK
+    GIẢNG VIÊN: Trần Thị B
+
+    CÔNG NGHỆ SỬ DỤNG:
+    - Backend: FastAPI, SQLAlchemy, PostgreSQL
+    - Frontend: React, TypeScript, TailwindCSS
+    - DevOps: Docker, GitHub Actions
+
+    NỘI DUNG:
+    Module 1: Thiết kế API RESTful với FastAPI
+    Module 2: Xác thực người dùng (JWT, OAuth2)
+    Module 3: Quản lý Database với SQLAlchemy
+    Module 4: Xây dựng giao diện với React
+    Module 5: State Management với Redux
+    Module 6: Deploy lên AWS/Heroku
+
+data_science_python:
+  title: "Khoa Học Dữ Liệu với Python"
+  desc: |
+    Phân tích dữ liệu, Machine Learning cơ bản với Pandas, NumPy, Scikit-learn.
+
+    KHÓA HỌC: DATA SCIENCE VỚI PYTHON
+    GIẢNG VIÊN: Dr. Lê Văn C
+
+    THƯ VIỆN CHÍNH:
+    - Pandas: Xử lý dữ liệu dạng bảng
+    - NumPy: Tính toán số học
+    - Matplotlib/Seaborn: Trực quan hóa
+    - Scikit-learn: Machine Learning
+
+    CHƯƠNG TRÌNH:
+    1. Làm sạch và tiền xử lý dữ liệu
+    2. Phân tích thống kê mô tả
+    3. Trực quan hóa dữ liệu nâng cao
+    4. Regression (Hồi quy tuyến tính)
+    5. Classification (Phân loại)
+    6. Clustering (Phân cụm)
+
+    DỰ ÁN: Dự đoán giá nhà, Phân loại email spam
+
+ai_deep_learning:
+  title: "Deep Learning & Neural Networks"
+  desc: |
+    Khóa học chuyên sâu về mạng nơ-ron, CNN, RNN, Transformers.
+
+    KHÓA HỌC: DEEP LEARNING NÂNG CAO
+    GIẢNG VIÊN: Dr. Phạm Minh D
+
+    FRAMEWORK: PyTorch, TensorFlow
+
+    NỘI DUNG:
+    - Phần 1: Nền tảng Neural Networks
+      + Perceptron, Backpropagation
+      + Activation Functions
+      + Optimization Algorithms (SGD, Adam)
+
+    - Phần 2: Convolutional Neural Networks (CNN)
+      + Image Classification
+      + Object Detection (YOLO, R-CNN)
+
+    - Phần 3: Recurrent Neural Networks (RNN)
+      + LSTM, GRU
+      + Sequence-to-Sequence Models
+
+    - Phần 4: Transformers & Attention
+      + BERT, GPT Architecture
+      + Fine-tuning Pre-trained Models
+
+docker_kubernetes:
+  title: "Docker & Kubernetes - DevOps Thực Chiến"
+  desc: |
+    Containerization và orchestration cho ứng dụng hiện đại.
+
+    KHÓA HỌC: DOCKER & KUBERNETES
+    GIẢNG VIÊN: Hoàng Văn E
+
+    MODULE 1: DOCKER FUNDAMENTALS
+    - Dockerfile best practices
+    - Multi-stage builds
+    - Docker Compose
+    - Volume & Network management
+
+    MODULE 2: KUBERNETES CORE
+    - Pods, Deployments, Services
+    - ConfigMaps & Secrets
+    - Persistent Volumes
+    - Ingress Controllers
+
+    MODULE 3: CI/CD PIPELINE
+    - GitHub Actions
+    - ArgoCD
+    - Monitoring với Prometheus & Grafana
+
+sql_database_design:
+  title: "Thiết Kế Cơ Sở Dữ Liệu SQL"
+  desc: |
+    PostgreSQL, MySQL - Từ cơ bản đến tối ưu hóa query.
+
+    KHÓA HỌC: SQL & DATABASE DESIGN
+    GIẢNG VIÊN: Ngô Thị F
+
+    NỘI DUNG:
+    Chương 1: SQL Cơ bản
+    - SELECT, WHERE, JOIN
+    - Aggregate Functions (COUNT, SUM, AVG)
+    - Subqueries
+
+    Chương 2: Thiết kế Database
+    - Normalization (1NF, 2NF, 3NF)
+    - Entity-Relationship Diagrams
+    - Indexing Strategies
+
+    Chương 3: Tối ưu hóa
+    - Query Optimization
+    - Execution Plans
+    - Partitioning & Sharding
+
+git_github_workflow:
+  title: "Git & GitHub - Làm Việc Nhóm Chuyên Nghiệp"
+  desc: |
+    Version control, branching strategies, code review.
+
+    KHÓA HỌC: GIT & GITHUB WORKFLOW
+    GIẢNG VIÊN: Vũ Văn G
+
+    NỘI DUNG:
+    1. Git Basics
+       - init, add, commit, push, pull
+       - Branching & Merging
+       - Resolving Conflicts
+
+    2. GitHub Features
+       - Pull Requests
+       - Code Review Best Practices
+       - GitHub Actions (CI/CD)
+
+    3. Advanced Workflows
+       - Git Flow vs Trunk-based Development
+       - Semantic Versioning
+       - Conventional Commits
+
+react_advanced:
+  title: "React Nâng Cao - Performance & Architecture"
+  desc: |
+    Hooks, Context API, Performance Optimization, Design Patterns.
+
+    KHÓA HỌC: REACT NÂNG CAO
+    GIẢNG VIÊN: Đặng Thị H
+
+    CHƯƠNG TRÌNH:
+    Module 1: Hooks Deep Dive
+    - useState, useEffect, useContext
+    - useReducer, useMemo, useCallback
+    - Custom Hooks
+
+    Module 2: State Management
+    - Context API vs Redux
+    - Zustand, Jotai
+
+    Module 3: Performance
+    - React.memo, lazy loading
+    - Code splitting
+    - Profiling & Debugging
+
+    Module 4: Architecture
+    - Component Design Patterns
+    - Folder Structure
+    - Testing (Jest, React Testing Library)
+
+aws_cloud_practitioner:
+  title: "AWS Cloud Practitioner - Nền Tảng Điện Toán Đám Mây"
+  desc: |
+    EC2, S3, Lambda, RDS - Kiến thức cơ bản về AWS.
+
+    KHÓA HỌC: AWS CLOUD PRACTITIONER
+    GIẢNG VIÊN: Lý Văn I
+
+    NỘI DUNG:
+    1. AWS Core Services
+       - EC2: Virtual Machines
+       - S3: Object Storage
+       - RDS: Relational Database
+       - Lambda: Serverless Computing
+
+    2. Networking
+       - VPC, Subnets
+       - Security Groups
+       - Load Balancers
+
+    3. Security & IAM
+       - Users, Groups, Roles
+       - Policies
+       - Best Practices
+
+    CHUẨN BỊ THI: AWS Certified Cloud Practitioner
+
+system_design_interviews:
+  title: "System Design cho Phỏng Vấn"
+  desc: |
+    Thiết kế hệ thống quy mô lớn - Twitter, Netflix, Uber.
+
+    KHÓA HỌC: SYSTEM DESIGN INTERVIEWS
+    GIẢNG VIÊN: Trịnh Văn J
+
+    CASE STUDIES:
+    1. Design Twitter
+       - News Feed Algorithm
+       - Scalability (Sharding, Replication)
+       - Caching Strategy
+
+    2. Design Netflix
+       - Video Streaming Architecture
+       - CDN
+       - Recommendation System
+
+    3. Design Uber
+       - Real-time Location Tracking
+       - Matching Algorithm
+       - Payment Processing
+
+    CONCEPTS:
+    - Load Balancing
+    - Database Partitioning
+    - Microservices vs Monolith
+
+algorithms_data_structures:
+  title: "Thuật Toán & Cấu Trúc Dữ Liệu"
+  desc: |
+    Nền tảng cho coding interviews - LeetCode, HackerRank.
+
+    KHÓA HỌC: ALGORITHMS & DATA STRUCTURES
+    GIẢNG VIÊN: Phan Thị K
+
+    NỘI DUNG:
+    Phần 1: Data Structures
+    - Arrays, Linked Lists
+    - Stacks, Queues
+    - Trees (Binary Tree, BST, AVL)
+    - Graphs
+    - Hash Tables
+
+    Phần 2: Algorithms
+    - Sorting (Quick, Merge, Heap Sort)
+    - Searching (Binary Search, DFS, BFS)
+    - Dynamic Programming
+    - Greedy Algorithms
+    - Backtracking
+
+    LUYỆN TẬP: 200+ bài LeetCode có lời giải chi tiết
+
+mobile_app_flutter:
+  title: "Phát Triển App Mobile với Flutter"
+  desc: |
+    Xây dựng ứng dụng iOS & Android từ một mã nguồn.
+
+    KHÓA HỌC: FLUTTER MOBILE DEVELOPMENT
+    GIẢNG VIÊN: Bùi Văn L
+
+    CÔNG NGHỆ: Flutter, Dart, Firebase
+
+    NỘI DUNG:
+    1. Flutter Basics
+       - Widgets (Stateless, Stateful)
+       - Layouts (Row, Column, Stack)
+       - Navigation & Routing
+
+    2. State Management
+       - Provider
+       - Riverpod
+       - BLoC Pattern
+
+    3. Backend Integration
+       - REST API
+       - Firebase (Auth, Firestore, Storage)
+       - Push Notifications
+
+    DỰ ÁN: Xây dựng app E-commerce hoàn chỉnh
+
+cybersecurity_basics:
+  title: "An Ninh Mạng Cơ Bản"
+  desc: |
+    Bảo mật ứng dụng web, mã hóa, penetration testing.
+
+    KHÓA HỌC: CYBERSECURITY FUNDAMENTALS
+    GIẢNG VIÊN: Đỗ Văn M
+
+    NỘI DUNG:
+    Module 1: Web Security
+    - SQL Injection
+    - XSS (Cross-Site Scripting)
+    - CSRF
+    - OWASP Top 10
+
+    Module 2: Cryptography
+    - Symmetric vs Asymmetric Encryption
+    - Hashing (SHA, bcrypt)
+    - SSL/TLS
+
+    Module 3: Network Security
+    - Firewalls
+    - VPN
+    - Intrusion Detection Systems
+
+    LAB: Kali Linux, Metasploit, Burp Suite
+
+blockchain_ethereum:
+  title: "Blockchain & Smart Contracts với Ethereum"
+  desc: |
+    Solidity, Web3.js, DApp Development.
+
+    KHÓA HỌC: BLOCKCHAIN & ETHEREUM
+    GIẢNG VIÊN: Võ Thị N
+
+    NỘI DUNG:
+    1. Blockchain Fundamentals
+       - Distributed Ledger
+       - Consensus Mechanisms (PoW, PoS)
+       - Cryptographic Hashing
+
+    2. Smart Contracts
+       - Solidity Programming
+       - ERC-20, ERC-721 Tokens
+       - Testing với Hardhat
+
+    3. DApp Development
+       - Web3.js / Ethers.js
+       - MetaMask Integration
+       - IPFS for Storage
+
+    DỰ ÁN: Xây dựng NFT Marketplace
+
+ui_ux_design:
+  title: "UI/UX Design - Thiết Kế Trải Nghiệm Người Dùng"
+  desc: |
+    Figma, Design Thinking, User Research.
+
+    KHÓA HỌC: UI/UX DESIGN
+    GIẢNG VIÊN: Lâm Thị O
+
+    NỘI DUNG:
+    Phần 1: UX Research
+    - User Personas
+    - User Journey Mapping
+    - Usability Testing
+
+    Phần 2: UI Design
+    - Color Theory
+    - Typography
+    - Layout & Grid Systems
+    - Design Systems
+
+    Phần 3: Tools
+    - Figma (Prototyping, Components)
+    - Adobe XD
+    - Principle (Animation)
+
+    DỰ ÁN: Thiết kế app Banking từ đầu
+project_management_agile:
+  title: "Quản Lý Dự Án Agile & Scrum Thực Chiến"
+  desc: |
+    Phương pháp Agile, Scrum, Kanban dành cho đội ngũ phát triển sản phẩm.
+
+    KHÓA HỌC: AGILE PROJECT MANAGEMENT
+    GIẢNG VIÊN: Nguyễn Minh P
+
+    NỘI DUNG:
+    1. Agile Mindset & Principles
+    2. Scrum Framework
+       - Sprint Planning
+       - Daily Scrum
+       - Sprint Review & Retrospective
+    3. Product Backlog & User Stories
+    4. Kanban System & Flow Optimization
+    5. Agile Metrics & Delivery Tracking
+
+    CHỨNG CHỈ:
+    - Chuẩn bị thi PSM I, PMI-ACP
+
+product_management_digital:
+  title: "Product Management cho Sản Phẩm Số"
+  desc: |
+    Tư duy sản phẩm, roadmap, analytics, growth.
+
+    KHÓA HỌC: DIGITAL PRODUCT MANAGEMENT
+    GIẢNG VIÊN: Trần Hoàng Q
+
+    NỘI DUNG:
+    - Product Discovery & Market Research
+    - Value Proposition & Product-Market Fit
+    - Roadmap Planning & Prioritization
+    - A/B Testing & Experimentation
+    - Product Analytics (Mixpanel, Amplitude)
+    - Growth Loop & Retention Strategy
+
+    CASE STUDIES:
+    - Fintech App
+    - Social Network Platform
+
+digital_marketing_360:
+  title: "Digital Marketing 360° - Từ Cơ Bản Đến Thực Chiến"
+  desc: |
+    SEO, Social Media, Performance Marketing, Content Strategy.
+
+    KHÓA HỌC: DIGITAL MARKETING FULL-STACK
+    GIẢNG VIÊN: Phạm Thị R
+
+    NỘI DUNG:
+    Module 1: Content Marketing
+    Module 2: SEO Onpage & Offpage
+    Module 3: Facebook & Google Ads
+    Module 4: Email Automation
+    Module 5: Analytics & Conversion Tracking
+
+    DỰ ÁN:
+    - Xây dựng chiến dịch Marketing cho thương hiệu E-commerce
+
+financial_investment_basics:
+  title: "Tài Chính Cá Nhân & Đầu Tư Cơ Bản"
+  desc: |
+    Nguyên tắc quản lý tiền, chứng khoán, ETF, trái phiếu.
+
+    KHÓA HỌC: PERSONAL FINANCE & INVESTMENT
+    GIẢNG VIÊN: Lê Thanh S
+
+    NỘI DUNG:
+    - Quản lý thu nhập & chi tiêu
+    - Quỹ khẩn cấp & bảo hiểm
+    - Đầu tư cổ phiếu & ETF
+    - Trái phiếu, vàng, bất động sản
+    - Nguyên tắc đa dạng hóa danh mục
+
+    CASE STUDY:
+    - Lập kế hoạch tài chính 5 năm
+
+data_engineering_foundations:
+  title: "Data Engineering Foundations"
+  desc: |
+    ETL Pipelines, Data Warehouse, Lakehouse, Spark.
+
+    KHÓA HỌC: DATA ENGINEERING CƠ BẢN
+    GIẢNG VIÊN: Vũ Đình T
+
+    CÔNG NGHỆ:
+    - Apache Airflow
+    - Spark
+    - BigQuery / Snowflake
+
+    NỘI DUNG:
+    1. Data Modeling
+    2. ETL vs ELT Pipelines
+    3. Batch & Streaming
+    4. Data Warehouse Architecture
+    5. Data Quality & Governance
+
+    DỰ ÁN:
+    - Xây dựng pipeline phân tích hành vi người dùng
+
+ai_prompt_engineering:
+  title: "Prompt Engineering & AI Automation"
+  desc: |
+    Ứng dụng LLMs vào công việc, xây chatbot, workflow tự động.
+
+    KHÓA HỌC: AI PROMPT & AUTOMATION
+    GIẢNG VIÊN: Nguyễn Hải U
+
+    NỘI DUNG:
+    - Prompt Patterns & Techniques
+    - Function Calling & Agents
+    - RAG Basics
+    - AI Workflow Automation
+    - Ứng dụng AI trong Business & Dev
+
+    DỰ ÁN:
+    - Tạo trợ lý AI xử lý tài liệu doanh nghiệp
+
+game_development_unity:
+  title: "Phát Triển Game với Unity 2D/3D"
+  desc: |
+    Game mechanics, physics, animation, deployment.
+
+    KHÓA HỌC: UNITY GAME DEVELOPMENT
+    GIẢNG VIÊN: Bảo Quốc V
+
+    NỘI DUNG:
+    1. Unity Editor & Game Objects
+    2. Physics & Collisions
+    3. Animation System
+    4. UI & HUD
+    5. Mobile Export & Optimization
+
+    DỰ ÁN:
+    - Platformer 2D
+    - Endless Runner 3D
+
+big_data_analytics:
+  title: "Big Data Analytics & Distributed Systems"
+  desc: |
+    Hadoop, Spark, Kafka, Data Lakes.
+
+    KHÓA HỌC: BIG DATA ANALYTICS
+    GIẢNG VIÊN: Đinh Ngọc W
+
+    NỘI DUNG:
+    - Distributed Computing Concepts
+    - Hadoop Ecosystem
+    - Spark DataFrames & RDDs
+    - Streaming với Kafka
+    - Data Lake Architecture
+
+    DỰ ÁN:
+    - Phân tích log hệ thống quy mô lớn
+
+iot_embedded_systems:
+  title: "IoT & Embedded Systems Cơ Bản"
+  desc: |
+    Arduino, ESP32, cảm biến, giao tiếp thiết bị.
+
+    KHÓA HỌC: IOT & EMBEDDED SYSTEMS
+    GIẢNG VIÊN: Nguyễn Văn X
+
+    NỘI DUNG:
+    - Microcontroller Fundamentals
+    - GPIO, PWM, UART, I2C
+    - Sensor Integration
+    - MQTT & Cloud Connectivity
+
+    DỰ ÁN:
+    - Hệ thống nhà thông minh mini
+
+soft_skills_communication:
+  title: "Kỹ Năng Giao Tiếp & Thuyết Trình Chuyên Nghiệp"
+  desc: |
+    Thuyết trình, đàm phán, giao tiếp trong môi trường doanh nghiệp.
+
+    KHÓA HỌC: PROFESSIONAL COMMUNICATION
+    GIẢNG VIÊN: Trần Mỹ Y
+
+    NỘI DUNG:
+    1. Communication Mindset
+    2. Presentation Frameworks
+    3. Negotiation Basics
+    4. Conflict Handling
+    5. Storytelling for Business
+
+    WORKSHOP:
+    - Thuyết trình trước hội đồng dự án
+financial_freedom_before_30:
+  title: "Tự do tài chính trước tuổi 30"
+  desc: |
+    Tác giả: Steve Hà
+    Thể loại: Tài chính
+
+    MÔ TẢ:
+    Cuốn sách hướng dẫn lộ trình đạt được sự độc lập tài chính thông qua quản lý chi tiêu, đầu tư thông minh và xây dựng thu nhập thụ động.
+
+    NỘI DUNG CHÍNH:
+    - Trụ cột 1: Kiếm tiền (Earning)
+      + Tối ưu hóa nguồn thu nhập chính
+      + Tạo thêm nguồn thu phụ
+    - Trụ cột 2: Tiết kiệm (Saving)
+      + Quy tắc 50/30/20
+      + Lối sống tối giản để tối đa hóa dòng tiền dư
+    - Trụ cột 3: Đầu tư (Investing)
+      + Sức mạnh của lãi kép
+      + Đầu tư chứng khoán dài hạn, bất động sản dòng tiền
+
+    TƯ TƯỞNG TRỌNG TÂM:
+    - “Tự do tài chính là khi thu nhập thụ động lớn hơn chi phí sinh hoạt”
+    - Quy tắc 4%: Tài sản = 25x chi phí sinh hoạt năm
+    - Cảnh báo: Tránh mua tiêu sản quá sớm
+    - Thông điệp: Hãy bắt đầu sớm — thời gian là đồng minh của lãi kép
+
+clean_code_programming:
+  title: "Clean Code - Mã Sạch"
+  desc: |
+    Tác giả: Robert C. Martin
+    Thể loại: Công nghệ
+
+    MÔ TẢ:
+    Cuốn sách kinh điển về kỹ thuật viết mã sạch, dễ đọc, dễ bảo trì và chuyên nghiệp.
+
+    TƯ TƯỞNG CHÍNH:
+    - Code sạch là code con người có thể hiểu được
+    - Nguyên tắc đặt tên: rõ nghĩa, tránh viết tắt mơ hồ
+    - Hàm phải nhỏ và chỉ làm một việc duy nhất (SRP)
+    - Comment chỉ dùng để giải thích “tại sao”, không mô tả “làm gì”
+    - Code format phải nhất quán
+    - Xử lý lỗi có trách nhiệm, tránh return null bừa bãi
+    - Unit Test phải tuân thủ nguyên tắc F.I.R.S.T
+
+    GIÁ TRỊ:
+    - Nâng cao chất lượng phần mềm
+    - Giảm chi phí bảo trì dài hạn
+
+atomic_habits_change:
+  title: "Atomic Habits - Thay đổi tí hon"
+  desc: |
+    Tác giả: James Clear
+    Thể loại: Phát triển bản thân
+
+    MÔ TẢ:
+    Cuốn sách về sức mạnh của những thay đổi nhỏ, giúp xây dựng thói quen tốt và loại bỏ thói quen xấu.
+
+    NGUYÊN LÝ CỐT LÕI:
+    - Thói quen là “lãi kép” của sự tự cải thiện
+    - Quy luật 1% tốt hơn mỗi ngày → 1 năm tốt hơn 37 lần
+
+    4 QUY LUẬT HÌNH THÀNH THÓI QUEN:
+    1. Làm cho nó rõ ràng (Cue)
+    2. Làm cho nó hấp dẫn (Craving)
+    3. Làm cho nó dễ dàng (Response)
+    4. Làm cho nó thỏa mãn (Reward)
+
+    ỨNG DỤNG:
+    - Muốn phá thói quen xấu → đảo ngược 4 quy luật
+    - Tập trung xây dựng hệ thống thay vì chỉ đặt mục tiêu
+    - Thay đổi bản sắc:
+      “Tôi không phải người hút thuốc” thay vì “Tôi đang cai thuốc”
+
+ai_new_era:
+  title: "AI trong kỷ nguyên mới"
+  desc: |
+    Tác giả: Tiến sĩ Kai-Fu Lee
+    Thể loại: Công nghệ
+
+    MÔ TẢ:
+    Bức tranh toàn cảnh về sự phát triển của trí tuệ nhân tạo và tác động của nó đến kinh tế, xã hội và con người.
+
+    NỘI DUNG CHÍNH:
+    - Sự trỗi dậy của Deep Learning
+    - 4 làn sóng AI:
+      + Internet AI
+      + Business AI
+      + Perception AI
+      + Autonomous AI
+    - Ảnh hưởng đến việc làm:
+      + AI thay thế công việc lặp lại
+      + Khó thay thế sáng tạo và cảm xúc
+    - Cạnh tranh công nghệ Mỹ – Trung
+    - Tương lai hợp tác Người – AI
+
+    THÔNG ĐIỆP:
+    - Phát triển kỹ năng mềm
+    - Học cách cộng tác cùng AI
+
+how_to_win_friends:
+  title: "Đắc Nhân Tâm"
+  desc: |
+    Tác giả: Dale Carnegie
+    Thể loại: Phát triển bản thân
+
+    MÔ TẢ:
+    Cuốn sách kinh điển về nghệ thuật giao tiếp và thu phục lòng người.
+
+    NGUYÊN TẮC CƠ BẢN:
+    - Không chỉ trích, oán trách hay than phiền
+    - Thành thật khen ngợi và biết ơn
+    - Gợi cho người khác mong muốn hành động
+
+    6 CÁCH TẠO THIỆN CẢM:
+    1. Thật sự quan tâm đến người khác
+    2. Mỉm cười
+    3. Ghi nhớ tên người khác
+    4. Biết lắng nghe
+    5. Nói về điều người khác quan tâm
+    6. Làm cho người khác cảm thấy họ quan trọng
+
+    GIÁ TRỊ:
+    - Cải thiện mối quan hệ
+    - Gia tăng ảnh hưởng tích cực

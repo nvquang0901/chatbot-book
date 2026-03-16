@@ -1,0 +1,8 @@
+__pycache__
+.git
+.env
+venv
+*.pyc
+.DS_Store
+app/data/products.json
+app/data/products.yml
